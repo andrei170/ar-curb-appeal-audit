@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A.R. Curb Appeal LLC - Digital Presence Audit</title>
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --ink:#e6edf3; --mut:#9aa7b4;
+    --line:#2a3340; --accent:#2f81f7; --good:#3fb950; --ok:#bb8009; --warn:#d29922;
+    --bad:#f85149; --gradF:#f85149; --gradD:#e8702a; --gradC:#d29922; --gradB:#3fb950; --gradA:#2ea043;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--mut);font-weight:600}
+
+  header{padding:46px 0 28px;border-bottom:1px solid var(--line);
+    background:radial-gradient(1200px 400px at 70% -10%,rgba(47,129,247,.18),transparent)}
+  h1{font-size:30px;font-weight:800;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--mut);font-size:15px}
+
+  .hero{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:center;margin:34px 0 8px}
+  @media(max-width:760px){.hero{grid-template-columns:1fr}}
+  .gradecard{background:linear-gradient(160deg,#22200e,#1c2330);border:1px solid var(--line);
+    border-radius:18px;padding:26px;text-align:center;position:relative;overflow:hidden}
+  .gradecard:before{content:"";position:absolute;inset:0;
+    background:radial-gradient(300px 160px at 50% 0,rgba(210,153,34,.22),transparent)}
+  .bigletter{font-size:96px;font-weight:900;line-height:1;color:var(--gradC);position:relative;
+    text-shadow:0 0 40px rgba(210,153,34,.45)}
+  .score100{font-size:18px;color:var(--mut);margin-top:6px;position:relative}
+  .heroread h2{font-size:21px;font-weight:800;margin-bottom:10px}
+  .heroread p{color:var(--mut);font-size:15.5px}
+  .heroread .tag{display:inline-block;margin-top:14px;padding:6px 12px;border:1px solid var(--line);
+    border-radius:999px;font-size:13px;color:var(--ink);background:var(--panel)}
+
+  section{padding:34px 0;border-bottom:1px solid var(--line)}
+  .h{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.14em;font-weight:700;margin-bottom:18px}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .row{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+    display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+  .rname{font-weight:600;font-size:15px}
+  .bar{height:7px;background:#0b0f15;border-radius:99px;margin-top:9px;overflow:hidden}
+  .fill{height:100%;border-radius:99px}
+  .badge{font-weight:800;font-size:15px;min-width:46px;height:46px;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;color:#0d1117}
+  .gF{background:var(--gradF)}.gD{background:var(--gradD)}.gC{background:var(--gradC)}
+  .gB{background:var(--gradB);color:#06210f}.gA{background:var(--gradA);color:#06210f}
+  .sc{font-size:12px;color:var(--mut);margin-top:3px}
+
+  .opp{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:760px){.opp{grid-template-columns:1fr}}
+  .ocard{background:linear-gradient(160deg,#0f2417,#161b22);border:1px solid #1f6f3a;border-radius:14px;padding:20px;text-align:center}
+  .ocard .lab{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--mut)}
+  .ocard .big{font-size:30px;font-weight:900;color:var(--good);margin:8px 0 2px}
+  .ocard .small{font-size:13px;color:var(--mut)}
+  .oppnote{color:var(--mut);font-size:14px;margin-top:14px}
+
+  .arrow{display:flex;align-items:center;justify-content:center;gap:18px;margin:6px 0 2px;flex-wrap:wrap}
+  .pill{font-size:60px;font-weight:900;line-height:1}
+  .pill.from{color:var(--gradC)} .pill.to{color:var(--gradA)}
+  .pilllab{font-size:12px;color:var(--mut);text-align:center;text-transform:uppercase;letter-spacing:.1em}
+  .ar{font-size:34px;color:var(--mut)}
+
+  ul.road{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:760px){ul.road{grid-template-columns:1fr}}
+  ul.road li{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+    border-radius:8px;padding:11px 14px;font-size:14.5px}
+  .road2 li{border-left-color:var(--good)}
+
+  .cta{text-align:center;padding:40px 0 56px}
+  .cta h2{font-size:22px;font-weight:800;margin-bottom:8px}
+  .cta p{color:var(--mut);font-size:15px}
+  footer{color:var(--mut);font-size:12.5px;text-align:center;padding:22px 0 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Digital Presence Audit</div>
+    <h1>A.R. Curb Appeal LLC</h1>
+    <div class="sub">Baltimore County, MD &nbsp;·&nbsp; Website, Local SEO, Conversion, Reputation &amp; Lead-Gen Readiness</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="gradecard">
+      <div class="eyebrow" style="position:relative">Overall Grade</div>
+      <div class="bigletter">C+</div>
+      <div class="score100">66 / 100</div>
+    </div>
+    <div class="heroread">
+      <h2>Strong work - competing against its own twin.</h2>
+      <p>Credit where due: this is one of the strongest contractor sites we have audited. Real SEO, real reviews, real content. But the business is running TWO live websites at once - the old site never redirects to the new one, publishes a different phone number, and splits every search signal in half. Add a personal Gmail as the published contact, ad clicks that land with no call tracking, and a 24-hour callback promise in a market where the first responder wins, and the picture is clear: excellent work, with expensive leaks the current setup has not closed.</p>
+      <span class="tag">Real SEO &nbsp;•&nbsp; Two competing websites &nbsp;•&nbsp; Untracked ad spend</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="h">The Scorecard - 12 Categories</div>
+    <div class="grid">
+
+      <div class="row"><div><div class="rname">Brand &amp; Domain Architecture</div><div class="bar"><div class="fill" style="width:25%;background:var(--gradF)"></div></div><div class="sc">Two live domains, no redirect, two phone numbers, Gmail contact</div></div><div class="badge gF">F</div></div>
+
+      <div class="row"><div><div class="rname">Website Design &amp; UX</div><div class="bar"><div class="fill" style="width:85%;background:var(--gradA)"></div></div><div class="sc">Modern, fast, credible - genuinely strong build</div></div><div class="badge gA">A-</div></div>
+
+      <div class="row"><div><div class="rname">Mobile Experience</div><div class="bar"><div class="fill" style="width:78%;background:var(--gradB)"></div></div><div class="sc">Responsive, optimized images, tap-to-call</div></div><div class="badge gB">B+</div></div>
+
+      <div class="row"><div><div class="rname">Site Speed &amp; Technical</div><div class="bar"><div class="fill" style="width:72%;background:var(--gradB)"></div></div><div class="sc">Clean stack, webp images; heavy homepage</div></div><div class="badge gB">B</div></div>
+
+      <div class="row"><div><div class="rname">On-Page SEO</div><div class="bar"><div class="fill" style="width:86%;background:var(--gradA)"></div></div><div class="sc">Location titles, schema, 175-page sitemap - real work</div></div><div class="badge gA">A-</div></div>
+
+      <div class="row"><div><div class="rname">Local SEO &amp; Google Profile</div><div class="bar"><div class="fill" style="width:58%;background:var(--gradC)"></div></div><div class="sc">Great reviews, but two sites and two numbers split the map signals</div></div><div class="badge gC">C+</div></div>
+
+      <div class="row"><div><div class="rname">Conversion &amp; Lead Capture</div><div class="bar"><div class="fill" style="width:75%;background:var(--gradB)"></div></div><div class="sc">Low-friction quote form; no instant booking or live estimate</div></div><div class="badge gB">B</div></div>
+
+      <div class="row"><div><div class="rname">Speed-to-Lead &amp; Follow-up</div><div class="bar"><div class="fill" style="width:35%;background:var(--gradD)"></div></div><div class="sc">"We'll call within 24 hours" - into a Gmail inbox</div></div><div class="badge gD">D</div></div>
+
+      <div class="row"><div><div class="rname">Content &amp; Authority</div><div class="bar"><div class="fill" style="width:85%;background:var(--gradA)"></div></div><div class="sc">Pricing-guide blog, FAQ, real galleries - excellent</div></div><div class="badge gA">A-</div></div>
+
+      <div class="row"><div><div class="rname">Reviews &amp; Reputation</div><div class="bar"><div class="fill" style="width:85%;background:var(--gradA)"></div></div><div class="sc">5.0 across Google, Angi, HomeAdvisor - a real asset</div></div><div class="badge gA">A-</div></div>
+
+      <div class="row"><div><div class="rname">Social Media Presence</div><div class="bar"><div class="fill" style="width:58%;background:var(--gradC)"></div></div><div class="sc">Profiles linked; the project work deserves a bigger stage</div></div><div class="badge gC">C+</div></div>
+
+      <div class="row"><div><div class="rname">Tracking &amp; Ads Readiness</div><div class="bar"><div class="fill" style="width:45%;background:var(--gradD)"></div></div><div class="sc">GA4 present - but paid ads run with NO call tracking, no pixel</div></div><div class="badge gD">D+</div></div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="h">What the Numbers Say Today</div>
+    <div class="opp">
+      <div class="ocard"><div class="lab">Live websites</div><div class="big">2</div><div class="small">competing in the same searches, splitting every signal</div></div>
+      <div class="ocard"><div class="lab">Phone numbers published</div><div class="big">2</div><div class="small">one per site - Google sees two different businesses</div></div>
+      <div class="ocard"><div class="lab">Calls attributed to ad spend</div><div class="big">0</div><div class="small">no call tracking on a paid Google Ads account</div></div>
+    </div>
+    <p class="oppnote">In luxury hardscaping the average project runs <b style="color:var(--ink)">$3,500 to $30,000+</b> (the company's own published pricing guides). At those tickets, every leaked lead is real money: ad clicks that cannot be traced to calls, an old website siphoning authority from the new one, and quote requests waiting up to 24 hours in a Gmail inbox while competitors answer in minutes. The foundation here is excellent. The leaks are what is expensive.</p>
+  </section>
+
+  <section>
+    <div class="h">Projected Grade After Build</div>
+    <div class="arrow">
+      <div><div class="pill from">C+</div><div class="pilllab">Today · 66/100</div></div>
+      <div class="ar">→</div>
+      <div><div class="pill to">A</div><div class="pilllab">After build · 90-93/100</div></div>
+    </div>
+    <p class="oppnote" style="text-align:center">This is the shortest distance to an A we have seen: the hard assets exist. Consolidate the domains, track the money, and answer first.</p>
+  </section>
+
+  <section>
+    <div class="h">Priority Roadmap - Fix First</div>
+    <ul class="road">
+      <li>Consolidate: one domain, 301-redirect the old site, one phone number everywhere</li>
+      <li>Retire the Gmail - branded email on the domain, one inbox with a pipeline behind it</li>
+      <li>Call tracking + conversion tracking so every ad dollar traces to a call or a form</li>
+      <li>Speed-to-lead: instant text + email reply to every estimate request - minutes, not 24 hours</li>
+    </ul>
+    <div class="h" style="margin-top:24px">Build Next - Compounding Growth</div>
+    <ul class="road road2">
+      <li>Review velocity engine: every finished project triggers the ask while the wow is fresh</li>
+      <li>Retargeting pixel: $10k-project visitors should never see you only once</li>
+      <li>Instant estimate ranges on the site - the pricing content already exists in the blog</li>
+      <li>Turn the project gallery into a weekly social proof feed - the work sells itself</li>
+    </ul>
+  </section>
+
+  <div class="cta">
+    <h2>The foundation is built. Stop the leaks.</h2>
+    <p>Good work got the business here. Consolidation, tracking, and speed decide who wins the $30,000 projects from here.</p>
+  </div>
+
+</div>
+
+<footer>Prepared by Andrei Givero · AG Consulting &nbsp;|&nbsp; andrei170.github.io/ag1</footer>
+</body>
+</html>

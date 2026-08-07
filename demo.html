@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A.R. Curb Appeal - Demo Concept by AG1</title>
+<style>
+  :root{
+    --bg:#0e1210; --panel:#151b17; --panel2:#1b231e; --ink:#eef0ea; --mut:#a7b0a3;
+    --line:#26302a; --brass:#c9a24b; --brass2:#a9853a; --green:#1d3a2a; --good:#63b57f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  .ribbon{background:var(--brass);color:#141006;text-align:center;font-size:12.5px;font-weight:700;
+    padding:7px 12px;letter-spacing:.08em;text-transform:uppercase;font-family:Arial,sans-serif}
+
+  nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line)}
+  .logo{font-size:19px;font-weight:700;letter-spacing:.02em}
+  .logo span{color:var(--brass)}
+  .navcta{background:var(--brass);color:#141006;text-decoration:none;font-weight:800;font-size:14px;
+    padding:11px 20px;border-radius:6px;font-family:Arial,sans-serif;letter-spacing:.03em}
+
+  .hero{position:relative;min-height:78vh;display:flex;align-items:center;
+    background:linear-gradient(rgba(10,14,11,.62),rgba(10,14,11,.78)),url('https://arcurbappealmd.com/assets/hero-BxcHg77w.webp') center/cover}
+  .hero .wrap{padding-top:70px;padding-bottom:70px}
+  .kick{color:var(--brass);font-size:13px;letter-spacing:.28em;text-transform:uppercase;font-family:Arial,sans-serif;font-weight:700}
+  h1{font-size:clamp(34px,5.5vw,58px);line-height:1.12;font-weight:700;margin:16px 0 18px;max-width:17ch}
+  .hero p{font-size:18px;color:#d6dcd2;max-width:52ch;margin-bottom:30px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-family:Arial,sans-serif;font-weight:800;font-size:15.5px;
+    padding:16px 28px;border-radius:6px;letter-spacing:.02em}
+  .btn.gold{background:var(--brass);color:#141006}
+  .btn.ghost{border:1.5px solid #ffffff55;color:#fff}
+  .hero .micro{margin-top:18px;font-size:13.5px;color:#b9c2b4;font-family:Arial,sans-serif}
+  .hero .micro b{color:var(--brass)}
+
+  .trust{border-bottom:1px solid var(--line);background:var(--panel)}
+  .trust .wrap{display:flex;justify-content:space-between;gap:18px;padding:20px 24px;flex-wrap:wrap}
+  .titem{font-family:Arial,sans-serif;font-size:13.5px;color:var(--mut)}
+  .titem b{color:var(--ink);display:block;font-size:16px;margin-bottom:2px}
+  .titem b .star{color:var(--brass)}
+
+  section{padding:72px 0}
+  .eyebrow{color:var(--brass);font-size:12.5px;letter-spacing:.26em;text-transform:uppercase;font-family:Arial,sans-serif;font-weight:700}
+  h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;margin:12px 0 14px}
+  .lede{color:var(--mut);font-size:16.5px;max-width:62ch}
+
+  .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+  @media(max-width:860px){.svc{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.svc{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+    transition:transform .25s ease, border-color .25s ease}
+  .card:hover{transform:translateY(-4px);border-color:var(--brass2)}
+  .card .ph{height:190px;background-size:cover;background-position:center}
+  .card .bd{padding:18px 20px 22px}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card p{font-size:14px;color:var(--mut);font-family:Arial,sans-serif}
+  .card .rng{display:inline-block;margin-top:12px;font-family:Arial,sans-serif;font-size:13px;font-weight:700;
+    color:var(--brass);border:1px solid var(--brass2);border-radius:999px;padding:5px 12px}
+
+  .band{background:var(--green);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .band .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+  @media(max-width:860px){.band .wrap{grid-template-columns:1fr}}
+  .band h2{margin-top:8px}
+  ul.steps{list-style:none;margin-top:8px}
+  ul.steps li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid #ffffff14;font-family:Arial,sans-serif}
+  ul.steps li:last-child{border-bottom:none}
+  .n{flex:0 0 40px;height:40px;border-radius:99px;background:var(--brass);color:#141006;display:flex;
+    align-items:center;justify-content:center;font-weight:900;font-size:17px}
+  ul.steps b{display:block;font-size:15.5px;margin-bottom:3px}
+  ul.steps p{font-size:13.5px;color:#c9d3c6}
+
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:36px}
+  @media(max-width:760px){.gal{grid-template-columns:1fr 1fr}}
+  .gal div{height:200px;border-radius:10px;background-size:cover;background-position:center;
+    transition:transform .25s ease}
+  .gal div:hover{transform:scale(1.025)}
+
+  .areas{margin-top:30px;display:flex;flex-wrap:wrap;gap:9px}
+  .areas span{font-family:Arial,sans-serif;font-size:13.5px;color:var(--mut);border:1px solid var(--line);
+    border-radius:999px;padding:7px 14px}
+
+  .quote{background:var(--panel)}
+  .quote .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;padding-top:70px;padding-bottom:70px}
+  @media(max-width:860px){.quote .wrap{grid-template-columns:1fr}}
+  .qform{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:26px}
+  .qform label{display:block;font-family:Arial,sans-serif;font-size:12.5px;color:var(--mut);
+    text-transform:uppercase;letter-spacing:.1em;margin:14px 0 6px}
+  .qform select,.qform input{width:100%;background:#10150f;border:1px solid var(--line);border-radius:8px;
+    color:var(--ink);padding:13px 14px;font-size:15px;font-family:Arial,sans-serif}
+  .qform .btn{width:100%;text-align:center;margin-top:20px;border:none;cursor:pointer;font-size:16px}
+  .qform .note{font-family:Arial,sans-serif;font-size:12.5px;color:var(--good);margin-top:12px;text-align:center}
+
+  .cta-final{text-align:center;padding:84px 0;position:relative;
+    background:linear-gradient(rgba(10,14,11,.72),rgba(10,14,11,.86)),url('https://arcurbappealmd.com/assets/gallery-real-1-BHVXPS_K.webp') center/cover}
+  .cta-final h2{font-size:clamp(28px,4vw,44px)}
+  .cta-final p{color:#ccd4c8;margin:12px auto 28px;max-width:52ch}
+
+  footer{padding:34px 0 90px;border-top:1px solid var(--line);color:var(--mut);font-family:Arial,sans-serif;font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#10150f;border-top:1px solid var(--brass2);
+    display:flex;gap:10px;justify-content:center;padding:10px 14px}
+  .callbar a{flex:1;max-width:260px;text-align:center;text-decoration:none;font-family:Arial,sans-serif;
+    font-weight:800;font-size:14.5px;padding:13px 10px;border-radius:8px}
+  .callbar .c1{background:var(--brass);color:#141006}
+  .callbar .c2{border:1.5px solid var(--brass2);color:var(--ink)}
+</style>
+</head>
+<body>
+
+<div class="ribbon">Design concept prepared for A.R. Curb Appeal LLC by AG1 Consulting - not the live site</div>
+
+<div class="wrap">
+  <nav>
+    <div class="logo">A.R. <span>Curb Appeal</span></div>
+    <a class="navcta" href="#quote">Get My Estimate</a>
+  </nav>
+</div>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kick">Luxury Hardscaping · Baltimore County &amp; Beyond</div>
+    <h1>Outdoor spaces built to last a lifetime.</h1>
+    <p>Founder-led, MHIC-licensed hardscaping: paver patios, retaining walls, and outdoor kitchens for Maryland's established neighborhoods.</p>
+    <div class="cta-row">
+      <a class="btn gold" href="#quote">Get My Instant Estimate Range</a>
+      <a class="btn ghost" href="tel:+14109822201">Call (410) 982-2201</a>
+    </div>
+    <div class="micro"><b>Answered in minutes, not days</b> - every enquiry gets an instant text and email response.</div>
+  </div>
+</div>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="titem"><b><span class="star">★</span> 5.0 on Google</b>50+ five-star reviews</div>
+    <div class="titem"><b><span class="star">★</span> 5.0 on Angi &amp; HomeAdvisor</b>Verified customer ratings</div>
+    <div class="titem"><b>MHIC #150581</b>Licensed &amp; fully insured</div>
+    <div class="titem"><b>Founder-led crews</b>Ruben Santos on your project</div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we build</div>
+    <h2>One crew. Every element of your outdoor space.</h2>
+    <p class="lede">Transparent, itemized estimates on every project - the ranges below are our real published pricing, not a teaser.</p>
+    <div class="svc">
+      <div class="card"><div class="ph" style="background-image:url('https://arcurbappealmd.com/assets/service-backyard-patios-By1586wb.webp')"></div><div class="bd"><h3>Paver Patios</h3><p>Custom-designed entertaining spaces, engineered base to last decades.</p><span class="rng">$3,500 - $15,000</span></div></div>
+      <div class="card"><div class="ph" style="background-image:url('https://arcurbappealmd.com/assets/service-retaining-walls-real-D800NhEF.jpg')"></div><div class="bd"><h3>Retaining Walls</h3><p>Structural and decorative stone walls that hold their ground.</p><span class="rng">$4,000 - $20,000+</span></div></div>
+      <div class="card"><div class="ph" style="background-image:url('https://arcurbappealmd.com/assets/service-outdoor-kitchens-Bc59yRFR.jpg')"></div><div class="bd"><h3>Outdoor Kitchens</h3><p>Cook, host, and live outside - built around how you entertain.</p><span class="rng">Custom quote</span></div></div>
+      <div class="card"><div class="ph" style="background-image:url('https://arcurbappealmd.com/__l5e/assets-v1/04eeef66-0108-4081-8415-8a95cca6ac78/fire-pit-installation.jpg')"></div><div class="bd"><h3>Fire Pits</h3><p>Gathering points that extend your season into the cold months.</p><span class="rng">$2,500 - $12,000</span></div></div>
+      <div class="card"><div class="ph" style="background-image:url('https://arcurbappealmd.com/assets/gallery-real-8-Cl9gUvF0.webp')"></div><div class="bd"><h3>Paver Driveways</h3><p>Curb appeal that starts at the street and lasts for decades.</p><span class="rng">$8,000 - $30,000+</span></div></div>
+      <div class="card"><div class="ph" style="background-image:url('https://arcurbappealmd.com/assets/gallery-2-HoOY-Nfd.jpg')"></div><div class="bd"><h3>Landscape Design</h3><p>Planting, lighting, and grading that frame the hardscape.</p><span class="rng">Custom quote</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">The process</div>
+      <h2>From first call to final walkthrough.</h2>
+      <p class="lede" style="color:#c9d3c6">No mystery, no chasing. You always know what happens next.</p>
+    </div>
+    <ul class="steps">
+      <li><span class="n">1</span><span><b>Instant response</b><p>Request an estimate and get a text back in minutes with your project range and next steps.</p></span></li>
+      <li><span class="n">2</span><span><b>On-site design consult</b><p>Ruben walks your space with you, and you get a transparent, itemized estimate.</p></span></li>
+      <li><span class="n">3</span><span><b>Built to last, reviewed at the end</b><p>Founder-led crew, clean site, final walkthrough - and we only ask for your review when you love it.</p></span></li>
+    </ul>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Recent projects</div>
+    <h2>Real Maryland projects. No stock photos.</h2>
+    <div class="gal">
+      <div style="background-image:url('https://arcurbappealmd.com/assets/gallery-real-1-BHVXPS_K.webp')"></div>
+      <div style="background-image:url('https://arcurbappealmd.com/assets/gallery-real-4-BC8dOfTW.webp')"></div>
+      <div style="background-image:url('https://arcurbappealmd.com/assets/gallery-real-6-DdYsnlUq.webp')"></div>
+      <div style="background-image:url('https://arcurbappealmd.com/assets/gallery-real-7-CF3WzIFe.webp')"></div>
+    </div>
+    <div class="areas">
+      <span>Timonium</span><span>Bel Air</span><span>Cockeysville</span><span>Towson</span><span>Hunt Valley</span>
+      <span>Lutherville</span><span>Phoenix</span><span>Monkton</span><span>Sparks-Glencoe</span><span>Fallston</span>
+      <span>Forest Hill</span><span>+ 15 more Maryland communities</span>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="quote">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Instant estimate</div>
+      <h2>Know your range before we ever visit.</h2>
+      <p class="lede">Pick your project and get an instant price range from our real published pricing, then a text from us within minutes to book your on-site design consult. No waiting by the phone.</p>
+      <p class="lede" style="margin-top:14px"><b style="color:var(--brass)">Demo note:</b> on the live build this form fires instant text-back, books directly into the calendar, and every submission is tracked to its source.</p>
+    </div>
+    <form class="qform" onsubmit="return false">
+      <label>Project type</label>
+      <select><option>Paver Patio</option><option>Retaining Wall</option><option>Outdoor Kitchen</option><option>Fire Pit</option><option>Paver Driveway</option><option>Landscape Design</option></select>
+      <label>Property</label>
+      <select><option>Residential</option><option>Commercial</option></select>
+      <label>Name</label>
+      <input type="text" placeholder="Your name">
+      <label>Mobile (we text you back in minutes)</label>
+      <input type="tel" placeholder="(410) 000-0000">
+      <button class="btn gold" type="submit">Show My Estimate Range</button>
+      <div class="note">Instant response · No obligation · MHIC #150581</div>
+    </form>
+  </div>
+</section>
+
+<div class="cta-final">
+  <div class="wrap">
+    <div class="eyebrow">Ready when you are</div>
+    <h2>Your backyard's best version is one call away.</h2>
+    <p>Founder-led, five-star rated, and built to last a lifetime. Talk to us today - we answer.</p>
+    <a class="btn gold" href="tel:+14109822201">Call (410) 982-2201</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>A.R. Curb Appeal LLC · MHIC #150581 · Licensed &amp; Insured · Baltimore County, MD</div>
+    <div>Design concept by AG1 Consulting · Not the live website</div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="c1" href="tel:+14109822201">📞 Call Now</a>
+  <a class="c2" href="#quote">Instant Estimate</a>
+</div>
+
+</body>
+</html>
